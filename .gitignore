@@ -1,0 +1,7 @@
+# Datasets
+data/
+*/MNIST/*
+*/CIFAR10/*
+*.tar.gz
+*.zip
+results/

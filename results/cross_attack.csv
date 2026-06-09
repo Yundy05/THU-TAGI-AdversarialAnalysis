@@ -1,0 +1,9 @@
+dataset,method,clean_acc,fgsm_acc,pgd_acc
+mnist,standard,0.9917,0.5097,0.0576
+mnist,fgsm_at,0.9915,0.9618,0.8982
+mnist,pgd_at,0.9921,0.9707,0.9637
+mnist,mat_cr,0.9922,0.9637,0.9552
+cifar10,standard,0.8499,0.0358,0.0
+cifar10,fgsm_at,0.6873,0.4253,0.3782
+cifar10,pgd_at,0.6505,0.427,0.3999
+cifar10,mat_cr,0.7626,0.4117,0.3387
