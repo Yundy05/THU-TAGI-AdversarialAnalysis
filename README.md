@@ -48,7 +48,7 @@ This script will:
 ---
 
 ## 2. Repository structure
-
+```bash
 The repo is organised as follows
 .
 ├── scripts/
